@@ -39,7 +39,7 @@ wipe-sqlite-db:  # Delete's the project database
 	rm -rf db.sqlite3
 
 serve: check-uv   # Run the project locally
-	uv run manage.py runserver ${local_config}
+	uv run manage.py runserver 8340 ${local_config}
 
 test: check-uv  # Run tests
 	uv run manage.py test ${local_config}
@@ -145,7 +145,7 @@ hasura-apply:  # Apply local Hasura configuration, be sure to have set HASURA_GR
 	hasura md apply --project graphql/v1beta2
 
 hasura-get-anon-schema:  # Dumps GraphQL schema
-	gq http://localhost:8080/v1/graphql --introspect > graphql/schema.graphql
+	gq http://localhost:8350/v1/graphql --introspect > graphql/schema.graphql
 
 kustomize-apply:  # (Kustomize) Run kubectl apply -k on the connected k8s cluster
 	kubectl apply -k Resources/k8s/kustomize/base/

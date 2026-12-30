@@ -81,7 +81,7 @@ A RESTful API for Pokémon - [pokeapi.co](https://pokeapi.co)
     make setup
     ```
 
-- Run the server on port `8000` using the following command:
+- Run the server on port `8340` using the following command:
 
     ```sh
     make serve
@@ -95,7 +95,7 @@ To build or rebuild the database by applying any CSV file update, run
 make build-db
 ```
 
-Visit [localhost:8000/api/v2/](http://localhost:8000/api/v2/) to see the running API!
+Visit [localhost:8340/api/v2/](http://localhost:8340/api/v2/) to see the running API!
 
 Each time the `build-db` script is run, it will iterate over each table in the database, wipe it, and rewrite each row using the data found in `data/v2/csv`.
 
@@ -168,7 +168,7 @@ When you start PokéAPI with the above Docker Compose setup, an [Hasura Engine](
 make hasura-apply
 ```
 
-When finished browse http://localhost:8080 and you will find the admin console. The GraphQL endpoint will be hosted at http://localhost:8080/v1/graphql.
+When finished browse http://localhost:8350 and you will find the admin console. The GraphQL endpoint will be hosted at http://localhost:8350/v1/graphql.
 
 A free public GraphiQL console is browsable at the address https://beta.pokeapi.co/graphql/console/. The relative GraphQL endpoint is accessible at https://beta.pokeapi.co/graphql/v1beta
 

@@ -51,7 +51,7 @@ services:
     image: hasura/graphql-engine:v2.50.2
     user: 1001:1001
     ports:
-      - "8080:8080"
+      - "8350:8080"
     depends_on:
       db:
         condition: service_healthy

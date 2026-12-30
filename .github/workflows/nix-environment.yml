@@ -52,5 +52,5 @@ jobs:
           nix-shell --run "
             nohup make serve &
             sleep 3 &&
-            curl -Ss http://localhost:8000/api/v2/pokemon/1/ | grep -q 'bulbasaur'
+            curl -Ss http://localhost:8340/api/v2/pokemon/1/ | grep -q 'bulbasaur'
           "
